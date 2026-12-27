@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: wisecow
-          image: ghcr.io/AAPKA-USERNAME/wisecow:latest
+          image: ghcr.io/bhavesh-ghodmare/wisecow:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 4499
